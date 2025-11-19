@@ -1,0 +1,5 @@
+{
+    "version": "1.0",
+    "frontendEntry": "./frontend/index.js",
+    "frontendHtml": "./frontend/index.html"
+}
